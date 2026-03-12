@@ -57,8 +57,7 @@
 
 **Tools**
 
-* Git
-* Docker
+* GitHub
 * VS Code
 
 ---
